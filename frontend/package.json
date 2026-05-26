@@ -3,7 +3,6 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "$schema": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/package.json",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -26,4 +25,3 @@
     "node": ">=18.0.0"
   }
 }
-
